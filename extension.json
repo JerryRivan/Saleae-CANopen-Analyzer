@@ -1,0 +1,13 @@
+{
+  "name": "CANopen Analyzer",
+  "apiVersion": "1.0.0",
+  "author": "Jerry Lu",
+  "version": "0.1.0",
+  "description": "Decodes CANopen (CiA 301) traffic on top of the built-in CAN analyzer: NMT, SYNC, EMCY, TIME, TPDO/RPDO 1-4, expedited and aborted SDOs, Heartbeat, Boot-up, and LSS.",
+  "extensions": {
+    "CANopen Analyzer": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.Hla"
+    }
+  }
+}
